@@ -1,0 +1,4 @@
+- [ ] [Stanford NER](http://nlp.stanford.edu/software/CRF-NER.shtml)
+- [ ] [Apache OpenNLP](http://opennlp.apache.org/)
+- [ ] [Stanford NLP](http://nlp.stanford.edu/)
+- [ ] [DBPedia Spotlight](https://github.com/dbpedia-spotlight/dbpedia-spotlight/wiki)
